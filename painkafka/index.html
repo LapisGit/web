@@ -1,172 +1,208 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>pain kafka</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <div id="centerWrapper">
-        <div id="customHeader">
-            <img src="banner.png" alt="pain kafka" width="975" height="180">
-        </div>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>pain kafka</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" type="image/x-icon" href="favicon.png">
 
-		<div id="music-section">
-            <div class="album-card">
-                <div class="album-art">
+        <script>
+            let banner;
+
+            function scrollBg(time){
+                if(!banner) banner = document.getElementById("banner");
+                document.body.style.backgroundPosition = `${time * 0.03}px ${window.scrollY * -0.1}px`;
+                banner.style.backgroundPosition = `0 ${window.scrollY * 0.2}px`;
+                requestAnimationFrame(scrollBg);
+            }
+
+            requestAnimationFrame(scrollBg);
+        </script>
+    </head>
+    <body>
+        <div id="centerWrapper">
+            <a href="/">
+                <div id="banner"></div>
+            </a>
+
+            <div id="music-section">
+                <div class="card music">
+                    <div class="album-art">
+                        <img src="albums/imnotstupid.jpg" alt="'crack addict' cover artwork">
+                    </div>
+                    <div class="album-info">
+                        <h2>i'm not stupid</h2>
+                        <p class="year">2026</p>
+                        <div class="track-list">
+                            <div class="track">
+                                <span class="track-num">1.</span>
+                                <span class="track-title">i'm not stupid</span>
+                                <span class="track-duration">2:00</span>
+                            </div>
+                        </div>
+                        <div class="buy-section">
+                            <span class="price">name your price</span>
+                            <a href="https://painkafka.bandcamp.com/track/im-not-stupid" class="buy-link">download now (bandcamp)</a>
+                            <p>(also available on streaming!)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card music">
+                    <div class="album-art">
                         <img src="albums/scuffysoldmixtape.png" alt="Album artwork">
+                    </div>
+                    <div class="album-info">
+                        <h2>scuffy's old mixtape</h2>
+                        <p class="year">2026</p>
+                        <div class="track-list">
+                            <div class="track">
+                                <span class="track-num">1.</span>
+                                <span class="track-title">intro / start&lt;3</span>
+                                <span class="track-duration">1:12</span>
+                            </div>
+                            <div class="track">
+                                <span class="track-num">2.</span>
+                                <span class="track-title">relentless lust and mystery</span>
+                                <span class="track-duration">3:04</span>
+                            </div>
+                            <div class="track">
+                                <span class="track-num">3.</span>
+                                <span class="track-title">your hazel eyes / my love</span>
+                                <span class="track-duration">1:14</span>
+                            </div>
+                            <div class="track">
+                                <span class="track-num">4.</span>
+                                <span class="track-title">mwah mwah</span>
+                                <span class="track-duration">1:18</span>
+                            </div>
+                            <div class="track">
+                                <span class="track-num">5.</span>
+                                <span class="track-title">rather be dead than in love (short version)</span>
+                                <span class="track-duration">1:32</span>
+                            </div>
+                            <div class="track">
+                                <span class="track-num">6.</span>
+                                <span class="track-title">xavi's mess / noise like a selfish person</span>
+                                <span class="track-duration">7:37</span>
+                            </div>
+                            <div class="track">
+                                <span class="track-num">7.</span>
+                                <span class="track-title">crack addict (original scuffy mix)</span>
+                                <span class="track-duration">3:26</span>
+                            </div>
+                            <div class="track">
+                                <span class="track-num">8.</span>
+                                <span class="track-title">outro / i love it when they play piano</span>
+                                <span class="track-duration">0:45</span>
+                            </div>
+                        </div>
+                        <div class="buy-section">
+                            <span class="price">$2.50</span>
+                            <a href="https://painkafka.bandcamp.com/album/scuffys-old-mixtape" class="buy-link">buy now (bandcamp)</a><br>
+                            <p>(also available on streaming, cd and cassette!)</p>
+                        </div>
+                    </div>
                 </div>
-                <div class="album-info">
-                    <h2>scuffy's old mixtape</h2>
-                    <p class="year">2026</p>
-                    <div class="track-list">
-                        <div class="track">
-                            <span class="track-num">1.</span>
-                            <span class="track-title">intro / start<3</span>
-                            <span class="track-duration">1:12</span>
+
+                <div class="card music">
+                    <div class="album-art">
+                        <img src="albums/crackaddict.jpeg" alt="'crack addict' cover artwork">
+                    </div>
+                    <div class="album-info">
+                        <h2>crack addict</h2>
+                        <p class="year">2026</p>
+                        <div class="track-list">
+                            <div class="track">
+                                <span class="track-num">1.</span>
+                                <span class="track-title">crack addict</span>
+                                <span class="track-duration">3:25</span>
+                            </div>
                         </div>
-						<div class="track">
-                            <span class="track-num">2.</span>
-                            <span class="track-title">relentless lust and mystery</span>
-                            <span class="track-duration">3:04</span>
-                        </div>
-						<div class="track">
-                            <span class="track-num">3.</span>
-                            <span class="track-title">your hazel eyes / my love</span>
-                            <span class="track-duration">1:14</span>
-                        </div>
-						<div class="track">
-                            <span class="track-num">4.</span>
-                            <span class="track-title">mwah mwah</span>
-                            <span class="track-duration">1:18</span>
-                        </div>
-						<div class="track">
-                            <span class="track-num">5.</span>
-                            <span class="track-title">rather be dead than in love (short version)</span>
-                            <span class="track-duration">⠀1:32</span>
-                        </div>
-						<div class="track">
-                            <span class="track-num">6.</span>
-                            <span class="track-title">xavi's mess / noise like a selfish person</span>
-                            <span class="track-duration">7:37</span>
-                        </div>
-						<div class="track">
-                            <span class="track-num">7.</span>
-                            <span class="track-title">crack addict (original scuffy mix)</span>
-                            <span class="track-duration">3:26</span>
-                        </div>
-						<div class="track">
-                            <span class="track-num">8.</span>
-                            <span class="track-title">outro / i love it when they play piano</span>
-                            <span class="track-duration">0:45</span>
+                        <div class="buy-section">
+                            <span class="price">name your price</span>
+                            <a href="https://painkafka.bandcamp.com/track/crack-addict" class="buy-link">download now (bandcamp)</a>
+                            <p>(also available on streaming!)</p>
                         </div>
                     </div>
-                    <div class="buy-section">
-                        <span class="price">$2.50</span>
-                        <a href="https://painkafka.bandcamp.com/album/scuffys-old-mixtape" class="buy-link">buy now (bandcamp)</a>
+                </div>
+
+                <div class="card music">
+                    <div class="album-art">
+                        <img src="albums/takemyhand.png" alt="'(take my hand and fly) into space' cover artwork">
                     </div>
-		    <p>(also available on streaming and cassette!)</p>
+                    <div class="album-info">
+                        <h2>(take my hand and fly) into space</h2>
+                        <p class="year">2026</p>
+                        <div class="track-list">
+                            <div class="track">
+                                <span class="track-num">1.</span>
+                                <span class="track-title">(take my hand and fly) into space</span>
+                                <span class="track-duration">1:42</span>
+                            </div>
+                        </div>
+                        <div class="buy-section">
+                            <span class="price">name your price</span>
+                            <a href="https://painkafka.bandcamp.com/track/take-my-hand-and-fly-into-space" class="buy-link">download now (bandcamp)</a>
+                            <p>(also available on streaming!)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card music">
+                    <div class="album-art">
+                        <img src="albums/takemyhanddemo.png" alt="'(take my hand and fly) into space - acoustic demo' cover artwork">
+                    </div>
+                    <div class="album-info">
+                        <h2>&lt;acoustic demo ver&gt; (take my hand and fly) into space</h2>
+                        <p class="year">2026</p>
+                        <div class="track-list">
+                            <div class="track">
+                                <span class="track-num">1.</span>
+                                <span class="track-title">&lt;acoustic demo ver&gt; (take my hand and fly) into space</span>
+                                <span class="track-duration">2:55</span>
+                            </div>
+                        </div>
+                        <div class="buy-section">
+                            <span class="price">name your price</span>
+                            <a href="https://painkafka.bandcamp.com/track/acoustic-demo-ver-take-my-hand-and-fly-into-space" class="buy-link">download now (bandcamp)</a>
+                            <p>(also available on streaming!)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2>about</h2>
+                    <p>pain kafka is an independent band by people across the world from eachother, mainly making genres such as noise rock.</p>
+                </div>
+
+                <div class="card">
+                    <h2>support</h2>
+                    <p>you can support pain kafka by buying music and physicals on bandcamp, more support options such a patreon will most likely be available soon to those who wish to support even more!</p>
+                </div>
+
+                <div class="card">
+                    <h2>band members</h2>
+                    <p>
+                        scuffy - he/him<br>
+                        sherlop - she/her/they<br>
+                        lapis - she/her<br>
+                        jachii - he/him/any<br>
+                        hi - he/they<br>
+                        nexmasher - he/him<br>
+                        xara - they/she<br>
+                        dane (physicals manager) - they/them
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h2>contact</h2>
+                    <p><a href="mailto:painkafkaband@gmail.com">painkafka@gmail.com</a></p>
+                    <p><a href="https://discord.gg/2Rh3FVW2ka">discord</a></p>
+                    <p>please only use the email for business emails, such as promotions and record label deals.</p>
                 </div>
             </div>
-		
-        <div id="music-section">
-            <div class="album-card">
-                <div class="album-art">
-                        <img src="albums/IMG_1189.jpeg" alt="Album artwork">
-                </div>
-                <div class="album-info">
-                    <h2>crack addict - single</h2>
-                    <p class="year">2026</p>
-                    <div class="track-list">
-                        <div class="track">
-                            <span class="track-num">1.</span>
-                            <span class="track-title">crack addict</span>
-                            <span class="track-duration">3:25</span>
-                        </div>
-                    </div>
-                    <div class="buy-section">
-                        <span class="price">name your price</span>
-                        <a href="https://painkafka.bandcamp.com/track/crack-addict" class="buy-link">download now (bandcamp)</a>
-                    </div>
-		    <p>(also available on streaming!)</p>
-                </div>
-            </div>
-            <div class="album-card">
-                <div class="album-art">
-                        <img src="albums/takemyhand.png" alt="Album artwork">
-                </div>
-                <div class="album-info">
-                    <h2>(take my hand and fly) into space - single</h2>
-                    <p class="year">2026</p>
-                    <div class="track-list">
-                        <div class="track">
-                            <span class="track-num">1.</span>
-                            <span class="track-title">(take my hand and fly) into space</span>
-                            <span class="track-duration">1:42</span>
-                        </div>
-                    </div>
-                    <div class="buy-section">
-                        <span class="price">name your price</span>
-                        <a href="https://painkafka.bandcamp.com/track/take-my-hand-and-fly-into-space" class="buy-link">download now (bandcamp)</a>
-                    </div>
-		    <p>(also available on streaming!)</p>
-                </div>
-            </div>
-
-            <div class="album-card">
-                <div class="album-art">
-                        <img src="albums/takemyhanddemo.png" alt="Album artwork">
-                </div>
-                <div class="album-info">
-                    <h2>&lt;acoustic demo ver&gt; (take my hand and fly) into space</h2>
-                    <p class="year">2026</p>
-                    <div class="track-list">
-                        <div class="track">
-                            <span class="track-num">1.</span>
-                            <span class="track-title">&lt;acoustic demo ver&gt; (take my hand and fly) into space</span>
-                            <span class="track-duration">2:55</span>
-                        </div>
-                    </div>
-                    <div class="buy-section">
-                        <span class="price">name your price</span>
-                        <a href="https://painkafka.bandcamp.com/track/acoustic-demo-ver-take-my-hand-and-fly-into-space" class="buy-link">download now (bandcamp)</a>
-                    </div>
-		    <p>(also available on streaming!)</p>
-                </div>
-            </div>
         </div>
-
-        <div id="about-section">
-            <h2>about</h2>
-            <p>pain kafka is an independent band by people across the world from eachother, mainly making genres such as noise rock.</p>
-        </div>
-
-	<div id="about-section">
-            <h2>support</h2>
-            <p>you can support pain kafka by buying music and physicals on bandcamp, more support options such a patreon will most likely be available soon to those who wish to support even more!</p>
-        </div>
-
-        <div id="about-section">
-            <h2>band members</h2>
-            <ul>
-                <li>scuffy - he/him</li>
-                <li>sherlop - she/her/they</li>
-                <li>lapis - she/her</li>
-                <li>jachii - he/him/any</li>
-                <li>hi - he/they</li>
-                <li>nexmasher - he/him</li>
-                <li>xara - they/she</li>
-                <li>dane (physicals manager) - they/them</li>
-            </ul>
-        </div>
-
-        <div id="contact-section">
-            <h2>contact</h2>
-            <p><a href="mailto:painkafkaband@gmail.com">email</a></p>
-	    <p><a href="https://discord.gg/VPW8SyCM">discord</a></p>
-            <p>please only use the email for business emails, such as promotions and record label deals.</p>
-        </div>
-    </div>
-</body>
+    </body>
 </html>
